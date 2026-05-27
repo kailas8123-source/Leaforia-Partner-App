@@ -1,0 +1,39 @@
+A Leaforia partner app should combine the calm, friendly design of the Leaforia marketplace with the operational capabilities of leading partner apps. The app will be used by sellers to manage their presence on the platform and track their business. Below is an outline of the core modules and interface elements.
+
+1. Onboarding and Login
+Mobile‑number authentication – sellers register and log in using their phone number. An OTP (one‑time password) verification flow ensures security while keeping sign‑up friction low.
+Profile completion – after logging in, sellers are prompted to complete their profile: shop name, address, contact details, profile photo, KYC documents (Aadhar/PAN), and a brief description. The app should show progress indicators (“KYC pending”, “Profile 80% complete”) to encourage completion. Location data can be captured for proximity‑based recommendations.
+2. Dashboard (Home)
+Earnings overview – a clean, card‑based dashboard summarises daily/weekly/monthly earnings, pending payouts and wallet balance. Charts or bar graphs can provide visual trends over time, echoing the analytics section of Zomato’s partner app. Buttons such as “Request payout” or “Withdraw to bank” can be displayed if wallet withdrawals are allowed.
+Orders & plans – show current subscription plans (e.g., commission tiers or promotional packages) and their status. Include quick metrics like number of live listings, orders in progress and out‑of‑stock items. For each plan, provide actions to upgrade, renew or view details.
+Announcements – provide a section for updates, platform news, promotional campaigns and tips. Use pill‑shaped alert banners or cards with icons to draw attention without overwhelming the screen.
+3. Inventory / Stock management
+Product catalogue – list all plants and accessories offered by the seller. Each product card shows an image, name, current stock count and price. Use a grid or list similar to Leaforia’s product cards with rounded corners and clear typography.
+Editing interface – tapping a product allows the partner to edit quantity, price, description and images. Provide toggle switches to mark an item in or out of stock, similar to Zomato’s menu management.
+Bulk actions – include options to add new items, duplicate an existing item, or update prices in bulk. Use modal forms or bottom sheets with clear fields, dropdowns and “Save” buttons.
+4. Order management
+Live orders – display a list of current orders with status indicators (new, accepted, preparing, dispatched, delivered). Each order card shows the customer’s name, items, delivery time and payment status. Provide buttons to accept or reject orders, update status and contact the customer if necessary.
+Order history – allow sellers to view past orders, filter by date range, and see details like ratings and customer feedback. Use collapsible rows or accordion panels for readability.
+5. Analytics and Wallet
+Payout and transaction history – show every credit and debit in the partner wallet, including order payouts, promotional credits, refunds or withdrawals. Provide filters and the ability to export statements.
+Performance metrics – charts or graphs showing average order value, conversion rates, high‑selling items, low‑stock alerts, and customer repeat rate. Use simple line/bar charts with the Leaforia colour palette. Ensure metrics align with those offered by Zomato’s business management features.
+6. Promotions and Offers
+Create offers – allow partners to set discounts or bundle deals on selected products. Provide options for duration, percentage/amount off, and highlight in search results. Show performance metrics (views, conversions) in the analytics section.
+Advertising slots – if the platform offers paid promotion, partners can purchase ad placements. Use clear pricing and expected reach metrics.
+7. Support and Help
+Help centre – integrate a ticketing system where partners can raise issues (e.g., payment problems, listing queries). Provide FAQ articles, chat support or call‑back options. Zomato’s partner app uses a help centre for quick resolution.
+Guides and tutorials – embed short videos or illustrated guides on how to optimise listings, pack orders, maintain plant quality etc.
+8. Ratings and Reviews
+Customer feedback – display star ratings and written reviews left by customers. Allow sellers to respond to feedback professionally. Provide aggregated scores (e.g., average rating over last 30 days) and highlight top compliments or recurring issues.
+Quality reminders – if ratings drop below a threshold, trigger alerts recommending improvement actions.
+9. Profile & Settings
+Profile page – includes seller photo, shop description, contact info, location, KYC status, bank details and working hours. Use a tabbed or segmented layout for clarity.
+KYC and compliance – show whether KYC is completed and provide reminders to upload missing documents. For vendors selling regulated items (e.g., pesticides), include licence numbers.
+Notifications – allow partners to configure push notification preferences (new orders, low stock alerts, payout updates, promotional opportunities). Provide toggles and summarise the changes.
+UI/UX guidelines
+Colour palette – base the interface on Leaforia’s palette: dark green for primary actions, pastel greens and beige for backgrounds, and occasional accent colours (e.g., light orange or yellow) for alerts or promotions. Use high contrast for text and icons to maintain readability.
+Typography – adopt a modern sans‑serif font similar to Inter or Poppins with clear hierarchy: large, bold headings; medium‑weight subheadings; regular body text. Maintain adequate line spacing.
+Spacing and alignment – follow an 8‑point grid for consistent margins and padding. Group related elements and leave breathing room between sections.
+Cards and modals – use rounded corners (8–12 px radius) and subtle shadows for depth. Each card should encapsulate a single piece of information (an order, a product, a metric). For editing or creating items, use modal windows or bottom sheets with clear “Cancel” and “Save” buttons.
+Icons and imagery – use line icons that match the weight of the font and Leaforia’s nature theme. Use high‑quality product photos with consistent aspect ratio. For placeholders or empty states, include friendly illustrations.
+Responsive design – ensure the app works well on both mobile phones and tablets. The grid should adapt from a single‑column layout on small screens to multi‑column on larger screens. Keep touch targets at least 44×44 px.
