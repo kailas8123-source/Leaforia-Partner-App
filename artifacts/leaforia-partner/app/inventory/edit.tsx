@@ -17,6 +17,7 @@ import * as Haptics from "expo-haptics";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAppData } from "@/context/AppDataContext";
+import { BarcodeScannerModal } from "@/components/BarcodeScannerModal";
 import { useColors } from "@/hooks/useColors";
 import {
   LEAFORIA_CATALOG,
@@ -46,6 +47,7 @@ export default function EditProductScreen() {
 
   const [isListening, setIsListening] = useState(false);
   const [voiceStatus, setVoiceStatus] = useState<string>("");
+  const [showScanner, setShowScanner] = useState(false);
   const micScale = useRef(new Animated.Value(1)).current;
   const micOpacity = useRef(new Animated.Value(1)).current;
   const pulseAnim = useRef<Animated.CompositeAnimation | null>(null);
@@ -247,6 +249,7 @@ export default function EditProductScreen() {
           micScale={micScale}
           micOpacity={micOpacity}
           onVoice={handleVoice}
+          onScan={() => setShowScanner(true)}
           onSelect={handleSelectPlant}
           insets={insets}
           colors={colors}
@@ -268,13 +271,23 @@ export default function EditProductScreen() {
           colors={colors}
         />
       )}
+
+      <BarcodeScannerModal
+        visible={showScanner}
+        catalog={LEAFORIA_CATALOG}
+        onScan={(plant) => {
+          setShowScanner(false);
+          handleSelectPlant(plant);
+        }}
+        onClose={() => setShowScanner(false)}
+      />
     </KeyboardAvoidingView>
   );
 }
 
 function CatalogStep({
   search, setSearch, filtered, isListening, voiceStatus,
-  micScale, micOpacity, onVoice, onSelect, insets, colors,
+  micScale, micOpacity, onVoice, onScan, onSelect, insets, colors,
 }: any) {
   return (
     <View style={{ flex: 1 }}>
@@ -308,6 +321,16 @@ function CatalogStep({
               />
             </Animated.View>
           </TouchableOpacity>
+
+          <View style={[styles.iconDivider, { backgroundColor: colors.border }]} />
+
+          <TouchableOpacity
+            onPress={onScan}
+            activeOpacity={0.8}
+            style={styles.micBtn}
+          >
+            <Feather name="maximize" size={20} color={colors.mutedForeground} />
+          </TouchableOpacity>
         </View>
 
         {voiceStatus ? (
@@ -316,7 +339,7 @@ function CatalogStep({
           </Text>
         ) : (
           <Text style={[styles.searchHint, { color: colors.mutedForeground }]}>
-            {filtered.length} plants available · Tap 🎤 to speak in any language
+            {filtered.length} plants · Tap 🎤 to speak · Tap ⬜ to scan barcode
           </Text>
         )}
       </View>
@@ -540,6 +563,11 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     alignItems: "center",
     justifyContent: "center",
+  },
+  iconDivider: {
+    width: 1,
+    height: 20,
+    marginHorizontal: 2,
   },
   voiceStatus: { fontSize: 13, fontFamily: "Inter_500Medium", textAlign: "center" },
   searchHint: { fontSize: 12, fontFamily: "Inter_400Regular", textAlign: "center" },

@@ -13,6 +13,7 @@ import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAppData } from "@/context/AppDataContext";
 import { ProductCard } from "@/components/ProductCard";
+import { PlantTranslatorModal } from "@/components/PlantTranslatorModal";
 import { useColors } from "@/hooks/useColors";
 
 export default function InventoryScreen() {
@@ -22,6 +23,7 @@ export default function InventoryScreen() {
   const { products, toggleProductStock } = useAppData();
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState<"all" | "inStock" | "outOfStock">("all");
+  const [translatingPlant, setTranslatingPlant] = useState<string | null>(null);
 
   const filtered = useMemo(() => {
     return products.filter((p) => {
@@ -96,6 +98,7 @@ export default function InventoryScreen() {
             product={item}
             onPress={() => router.push({ pathname: "/inventory/edit", params: { id: item.id } })}
             onToggleStock={() => toggleProductStock(item.id)}
+            onTranslate={() => setTranslatingPlant(item.name)}
           />
         )}
         contentContainerStyle={[styles.grid, { paddingBottom: insets.bottom + 90 }]}
@@ -110,6 +113,12 @@ export default function InventoryScreen() {
             </Text>
           </View>
         }
+      />
+
+      <PlantTranslatorModal
+        visible={translatingPlant !== null}
+        plantName={translatingPlant ?? ""}
+        onClose={() => setTranslatingPlant(null)}
       />
     </View>
   );

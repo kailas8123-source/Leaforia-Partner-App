@@ -8,9 +8,10 @@ interface Props {
   product: Product;
   onPress: () => void;
   onToggleStock: () => void;
+  onTranslate?: () => void;
 }
 
-export function ProductCard({ product, onPress, onToggleStock }: Props) {
+export function ProductCard({ product, onPress, onToggleStock, onTranslate }: Props) {
   const colors = useColors();
 
   return (
@@ -29,6 +30,16 @@ export function ProductCard({ product, onPress, onToggleStock }: Props) {
           <View style={styles.outBadge}>
             <Text style={styles.outText}>Out</Text>
           </View>
+        )}
+        {onTranslate && (
+          <TouchableOpacity
+            style={[styles.translateBtn, { backgroundColor: colors.card, borderColor: colors.border }]}
+            onPress={(e) => { e.stopPropagation(); onTranslate(); }}
+            activeOpacity={0.8}
+            hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+          >
+            <Text style={{ fontSize: 11 }}>🌐</Text>
+          </TouchableOpacity>
         )}
       </View>
 
@@ -64,9 +75,7 @@ export function ProductCard({ product, onPress, onToggleStock }: Props) {
           onPress={onToggleStock}
           activeOpacity={0.8}
         >
-          <Text
-            style={[styles.toggleText, { color: product.inStock ? "#27AE60" : "#E74C3C" }]}
-          >
+          <Text style={[styles.toggleText, { color: product.inStock ? "#27AE60" : "#E74C3C" }]}>
             {product.inStock ? "In Stock" : "Out of Stock"}
           </Text>
         </TouchableOpacity>
@@ -101,6 +110,17 @@ const styles = StyleSheet.create({
     color: "#fff",
     fontSize: 10,
     fontFamily: "Inter_600SemiBold",
+  },
+  translateBtn: {
+    position: "absolute",
+    top: 8,
+    left: 8,
+    width: 26,
+    height: 26,
+    borderRadius: 8,
+    borderWidth: 1,
+    alignItems: "center",
+    justifyContent: "center",
   },
   info: {
     padding: 10,
