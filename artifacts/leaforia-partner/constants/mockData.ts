@@ -368,3 +368,61 @@ export const MOCK_PROMOTIONS: Promotion[] = [
 
 export const WEEKLY_EARNINGS = [4200, 6800, 5400, 7200, 8900, 6100, 9400];
 export const MONTHLY_EARNINGS = [32000, 45000, 38000, 52000, 61000, 48000];
+
+export interface CatalogPlant {
+  id: string;
+  name: string;
+  aliases: string[];
+  category: string;
+  suggestedPrice: number;
+  emoji: string;
+}
+
+export const LEAFORIA_CATALOG: CatalogPlant[] = [
+  { id: "c1", name: "Money Plant", aliases: ["pothos", "epipremnum", "money plant", "मनी प्लांट", "पैसा पौधा", "golden pothos"], category: "Indoor Plants", suggestedPrice: 299, emoji: "🪴" },
+  { id: "c2", name: "Snake Plant", aliases: ["sansevieria", "snake plant", "सांप पौधा", "mother in law tongue"], category: "Indoor Plants", suggestedPrice: 449, emoji: "🌿" },
+  { id: "c3", name: "Peace Lily", aliases: ["spathiphyllum", "peace lily", "शांति लिली", "white lily"], category: "Flowering Plants", suggestedPrice: 599, emoji: "🌸" },
+  { id: "c4", name: "Aloe Vera", aliases: ["aloe", "aloe vera", "ghritkumari", "घृतकुमारी", "कुआरपाठा"], category: "Succulents", suggestedPrice: 199, emoji: "🌵" },
+  { id: "c5", name: "Rose", aliases: ["rose", "gulab", "गुलाब", "red rose", "pink rose"], category: "Flowering Plants", suggestedPrice: 349, emoji: "🌹" },
+  { id: "c6", name: "Tulsi", aliases: ["holy basil", "tulsi", "तुलसी", "basil", "ocimum"], category: "Indoor Plants", suggestedPrice: 99, emoji: "🌱" },
+  { id: "c7", name: "Bamboo Palm", aliases: ["bamboo", "bamboo palm", "बांस", "chamaedorea"], category: "Indoor Plants", suggestedPrice: 699, emoji: "🎋" },
+  { id: "c8", name: "Jade Plant", aliases: ["jade", "jade plant", "crassula", "मोटी पत्ती", "rubber plant"], category: "Succulents", suggestedPrice: 349, emoji: "🌿" },
+  { id: "c9", name: "ZZ Plant", aliases: ["zz plant", "zamioculcas", "zanzibar gem", "जेड जेड"], category: "Indoor Plants", suggestedPrice: 599, emoji: "🪴" },
+  { id: "c10", name: "Monstera", aliases: ["monstera", "swiss cheese plant", "मॉन्स्टेरा", "split leaf", "monstera deliciosa"], category: "Indoor Plants", suggestedPrice: 799, emoji: "🌿" },
+  { id: "c11", name: "Spider Plant", aliases: ["spider plant", "chlorophytum", "spider", "मकड़ी पौधा"], category: "Indoor Plants", suggestedPrice: 249, emoji: "🪴" },
+  { id: "c12", name: "Hibiscus", aliases: ["hibiscus", "gudhal", "गुड़हल", "China rose", "जासवंद"], category: "Flowering Plants", suggestedPrice: 299, emoji: "🌺" },
+  { id: "c13", name: "Marigold", aliases: ["marigold", "genda", "गेंदा", "tagetes", "french marigold"], category: "Flowering Plants", suggestedPrice: 79, emoji: "🌼" },
+  { id: "c14", name: "Bougainvillea", aliases: ["bougainvillea", "bouganvilla", "बोगेनविलिया", "paper flower", "kagaz phool"], category: "Outdoor Plants", suggestedPrice: 449, emoji: "🌸" },
+  { id: "c15", name: "Cactus Mix", aliases: ["cactus", "cacti", "कैक्टस", "desert plant"], category: "Succulents", suggestedPrice: 299, emoji: "🌵" },
+  { id: "c16", name: "Ficus", aliases: ["ficus", "fig tree", "banyan", "फाइकस", "rubber tree"], category: "Indoor Plants", suggestedPrice: 899, emoji: "🌳" },
+  { id: "c17", name: "Boston Fern", aliases: ["fern", "boston fern", "फर्न", "sword fern"], category: "Indoor Plants", suggestedPrice: 399, emoji: "🌿" },
+  { id: "c18", name: "Lucky Bamboo", aliases: ["lucky bamboo", "dracaena", "लकी बांस", "feng shui bamboo"], category: "Indoor Plants", suggestedPrice: 249, emoji: "🎋" },
+  { id: "c19", name: "Croton", aliases: ["croton", "codiaeum", "क्रोटन", "garden croton"], category: "Outdoor Plants", suggestedPrice: 349, emoji: "🌿" },
+  { id: "c20", name: "Lavender", aliases: ["lavender", "lavandula", "लैवेंडर", "english lavender"], category: "Flowering Plants", suggestedPrice: 499, emoji: "💜" },
+  { id: "c21", name: "Chrysanthemum", aliases: ["chrysanthemum", "guldaudi", "गुलदाउदी", "mums", "shevanti"], category: "Flowering Plants", suggestedPrice: 199, emoji: "🌼" },
+  { id: "c22", name: "Jasmine", aliases: ["jasmine", "mogra", "मोगरा", "chameli", "चमेली", "juhi", "रात की रानी"], category: "Flowering Plants", suggestedPrice: 299, emoji: "🌸" },
+  { id: "c23", name: "Rubber Plant", aliases: ["rubber plant", "ficus elastica", "रबर प्लांट", "rubber tree"], category: "Indoor Plants", suggestedPrice: 649, emoji: "🌿" },
+  { id: "c24", name: "Bird of Paradise", aliases: ["bird of paradise", "strelitzia", "tropical plant"], category: "Outdoor Plants", suggestedPrice: 1299, emoji: "🌴" },
+  { id: "c25", name: "Pothos Marble Queen", aliases: ["marble queen", "pothos", "marble pothos", "white pothos"], category: "Indoor Plants", suggestedPrice: 349, emoji: "🪴" },
+  { id: "c26", name: "Aglaonema", aliases: ["aglaonema", "chinese evergreen", "अग्लोनेमा", "red aglaonema"], category: "Indoor Plants", suggestedPrice: 549, emoji: "🌿" },
+  { id: "c27", name: "Dieffenbachia", aliases: ["dieffenbachia", "dumb cane", "डिफेनबैकिया"], category: "Indoor Plants", suggestedPrice: 449, emoji: "🌿" },
+  { id: "c28", name: "Areca Palm", aliases: ["areca palm", "areca", "अरेका पाम", "butterfly palm", "golden palm"], category: "Indoor Plants", suggestedPrice: 799, emoji: "🌴" },
+  { id: "c29", name: "Adenium", aliases: ["adenium", "desert rose", "desert plant", "एडेनियम"], category: "Flowering Plants", suggestedPrice: 399, emoji: "🌹" },
+  { id: "c30", name: "Anthurium", aliases: ["anthurium", "flamingo flower", "एन्थुरियम", "red anthurium"], category: "Flowering Plants", suggestedPrice: 699, emoji: "🌺" },
+  { id: "c31", name: "Philodendron", aliases: ["philodendron", "heart leaf", "फिलोडेंड्रोन", "brasil"], category: "Indoor Plants", suggestedPrice: 499, emoji: "🌿" },
+  { id: "c32", name: "Echeveria", aliases: ["echeveria", "succulent rosette", "hen and chicks", "एकेवेरिया"], category: "Succulents", suggestedPrice: 199, emoji: "🌵" },
+  { id: "c33", name: "Kalanchoe", aliases: ["kalanchoe", "flaming katy", "कलंचो", "flowering succulent"], category: "Succulents", suggestedPrice: 299, emoji: "🌸" },
+  { id: "c34", name: "Mango Plant", aliases: ["mango", "aam", "आम", "mango plant", "mango tree sapling"], category: "Outdoor Plants", suggestedPrice: 349, emoji: "🥭" },
+  { id: "c35", name: "Lemon Tree", aliases: ["lemon", "nimbu", "नींबू", "citrus", "lemon plant"], category: "Outdoor Plants", suggestedPrice: 499, emoji: "🍋" },
+  { id: "c36", name: "Curry Leaf Plant", aliases: ["curry leaf", "kadi patta", "कड़ी पत्ता", "meetha neem", "मीठा नीम"], category: "Outdoor Plants", suggestedPrice: 149, emoji: "🌱" },
+  { id: "c37", name: "Mint", aliases: ["mint", "pudina", "पुदीना", "spearmint", "peppermint"], category: "Indoor Plants", suggestedPrice: 79, emoji: "🌱" },
+  { id: "c38", name: "Coriander Plant", aliases: ["coriander", "dhania", "धनिया", "cilantro"], category: "Indoor Plants", suggestedPrice: 49, emoji: "🌿" },
+  { id: "c39", name: "Air Plant", aliases: ["air plant", "tillandsia", "tillandsia", "हवा पौधा", "no soil plant"], category: "Indoor Plants", suggestedPrice: 249, emoji: "🌱" },
+  { id: "c40", name: "Peperomia", aliases: ["peperomia", "radiator plant", "पेपेरोमिया", "baby rubber plant"], category: "Indoor Plants", suggestedPrice: 349, emoji: "🪴" },
+  { id: "c41", name: "String of Pearls", aliases: ["string of pearls", "senecio", "pearl plant", "मोती माला पौधा"], category: "Succulents", suggestedPrice: 399, emoji: "🌵" },
+  { id: "c42", name: "Haworthia", aliases: ["haworthia", "zebra plant", "zebra cactus", "हैवर्थिया"], category: "Succulents", suggestedPrice: 249, emoji: "🌵" },
+  { id: "c43", name: "Dahlia", aliases: ["dahlia", "डहेलिया", "dahlia flower"], category: "Flowering Plants", suggestedPrice: 199, emoji: "🌸" },
+  { id: "c44", name: "Sunflower Plant", aliases: ["sunflower", "surajmukhi", "सूरजमुखी", "helianthus"], category: "Outdoor Plants", suggestedPrice: 129, emoji: "🌻" },
+  { id: "c45", name: "Bamboo", aliases: ["bamboo", "baans", "बांस", "lucky bamboo", "giant bamboo"], category: "Outdoor Plants", suggestedPrice: 599, emoji: "🎋" },
+];
+
